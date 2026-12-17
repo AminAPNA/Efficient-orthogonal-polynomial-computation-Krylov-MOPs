@@ -1,4 +1,5 @@
 IEP_MOP
+
 This code accompanies the paper "Krylov and core transformation algorithms for an inverse eigenvalue problem to compute recurrences of multiple orthogonal polynomials" by
 Amin Faghih, Michele Rinelli, Marc Van Barel, Raf Vandebril and Robbe Vermeiren
 This research code mainly consists of three algorithms to solve the inverse eigenvalue problem (IEP):
@@ -16,6 +17,7 @@ IEP_CORE
 
 
 Experiments
+
 The experiments discussed in section 6 of the paper can be found in:
 
 Experiment_Hahn_Kravchuk.m: Comparison of accuracy and biorthogonalization loss for the multiple Hahn or Kravchuk polynomials
